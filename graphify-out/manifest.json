@@ -1,7 +1,7 @@
 {
   ".claude/settings.json": {
-    "mtime": 1794312785.9002779,
-    "seen": 1796462117.4810352,
+    "mtime": 1796464848.5729108,
+    "seen": 1796464981.5810905,
     "ast_hash": "0a0ef578e59e2bb38c69f1dcb49a0e1a",
     "semantic_hash": "0a0ef578e59e2bb38c69f1dcb49a0e1a"
   },
@@ -48,14 +48,14 @@
     "semantic_hash": "77be8398c2375275b6a92e28fa962084"
   },
   ".claude/CLAUDE.md": {
-    "mtime": 1794312785.8999765,
-    "seen": 1796462117.4810543,
+    "mtime": 1796464848.5723977,
+    "seen": 1796464981.5811138,
     "ast_hash": "9b31786b637be3c13978bec4c2330752",
     "semantic_hash": "9b31786b637be3c13978bec4c2330752"
   },
   "CLAUDE.md": {
-    "mtime": 1794312785.9001794,
-    "seen": 1796462117.4810555,
+    "mtime": 1796464848.5738146,
+    "seen": 1796464981.5811152,
     "ast_hash": "67d88e9d0760c3ba54c75dfd9551c1c5",
     "semantic_hash": "67d88e9d0760c3ba54c75dfd9551c1c5"
   },
@@ -142,5 +142,11 @@
     "seen": 1796462117.481071,
     "ast_hash": "d29881ff6ed0023fad7595e4552642ae",
     "semantic_hash": "d29881ff6ed0023fad7595e4552642ae"
+  },
+  "ops/mac-mini/status-2026-11-18.md": {
+    "mtime": 1796464848.568505,
+    "seen": 1796464981.5811315,
+    "ast_hash": "8bc16aa4d31957ad3df938db1a4f15b0",
+    "semantic_hash": "8bc16aa4d31957ad3df938db1a4f15b0"
   }
 }
