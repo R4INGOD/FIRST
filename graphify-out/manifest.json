@@ -1,0 +1,146 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1794312785.9002779,
+    "seen": 1796462117.4810352,
+    "ast_hash": "0a0ef578e59e2bb38c69f1dcb49a0e1a",
+    "semantic_hash": "0a0ef578e59e2bb38c69f1dcb49a0e1a"
+  },
+  "ops/mac-mini/hermes/skills/project-manager/scripts/fleet-status.mjs": {
+    "mtime": 1793719520.534857,
+    "seen": 1796462117.4810429,
+    "ast_hash": "01e517776ac77cc0120d9f81c145e5cd",
+    "semantic_hash": "01e517776ac77cc0120d9f81c145e5cd"
+  },
+  "ops/mac-mini/hermes/skills/project-manager/scripts/navi-brief.mjs": {
+    "mtime": 1793719520.5349228,
+    "seen": 1796462117.481046,
+    "ast_hash": "592eefbece4b379fdcef6ddb698f678a",
+    "semantic_hash": "592eefbece4b379fdcef6ddb698f678a"
+  },
+  "ops/reel-scout/install.sh": {
+    "mtime": 1793719520.5355258,
+    "seen": 1796462117.4810476,
+    "ast_hash": "07fc0ddda795270fd4df82012c05afd0",
+    "semantic_hash": "07fc0ddda795270fd4df82012c05afd0"
+  },
+  "ops/reel-scout/mcp_server.py": {
+    "mtime": 1793719520.5355258,
+    "seen": 1796462117.4810493,
+    "ast_hash": "da3671cc65f5d8bfd5c9b188a0eaf577",
+    "semantic_hash": "da3671cc65f5d8bfd5c9b188a0eaf577"
+  },
+  "ops/reel-scout/reel_scout.py": {
+    "mtime": 1793719520.5355258,
+    "seen": 1796462117.4810507,
+    "ast_hash": "0434759ba23ad0ae2903d011c1962c64",
+    "semantic_hash": "0434759ba23ad0ae2903d011c1962c64"
+  },
+  "ops/windows-pc/setup-ubuntu.sh": {
+    "mtime": 1793719520.5364075,
+    "seen": 1796462117.481052,
+    "ast_hash": "bf034d3cff8fc02813498a800674d728",
+    "semantic_hash": "bf034d3cff8fc02813498a800674d728"
+  },
+  "ops/windows-pc/setup-windows.ps1": {
+    "mtime": 1793719520.5364075,
+    "seen": 1796462117.4810529,
+    "ast_hash": "77be8398c2375275b6a92e28fa962084",
+    "semantic_hash": "77be8398c2375275b6a92e28fa962084"
+  },
+  ".claude/CLAUDE.md": {
+    "mtime": 1794312785.8999765,
+    "seen": 1796462117.4810543,
+    "ast_hash": "9b31786b637be3c13978bec4c2330752",
+    "semantic_hash": "9b31786b637be3c13978bec4c2330752"
+  },
+  "CLAUDE.md": {
+    "mtime": 1794312785.9001794,
+    "seen": 1796462117.4810555,
+    "ast_hash": "67d88e9d0760c3ba54c75dfd9551c1c5",
+    "semantic_hash": "67d88e9d0760c3ba54c75dfd9551c1c5"
+  },
+  "docs/app-redesign-vision.md": {
+    "mtime": 1793719520.5280557,
+    "seen": 1796462117.4810567,
+    "ast_hash": "7a254d4e3e3d82d18bccc4caa2ff5811",
+    "semantic_hash": "7a254d4e3e3d82d18bccc4caa2ff5811"
+  },
+  "docs/milestone-app-non-renter-appeal.md": {
+    "mtime": 1793719520.533962,
+    "seen": 1796462117.4810581,
+    "ast_hash": "eb4208f6045373a2b0c1c39c0e27ec89",
+    "semantic_hash": "eb4208f6045373a2b0c1c39c0e27ec89"
+  },
+  "docs/navi-agents-view.md": {
+    "mtime": 1793719520.533962,
+    "seen": 1796462117.4810593,
+    "ast_hash": "57e281ddcc894df236433fd9dcd96d3a",
+    "semantic_hash": "57e281ddcc894df236433fd9dcd96d3a"
+  },
+  "docs/studio-pricing-and-projections.md": {
+    "mtime": 1793719520.533962,
+    "seen": 1796462117.4810605,
+    "ast_hash": "a67367dfb6c013acb3b45ad4fb8ccf78",
+    "semantic_hash": "a67367dfb6c013acb3b45ad4fb8ccf78"
+  },
+  "ops/mac-mini/hermes/README.md": {
+    "mtime": 1793719520.5345583,
+    "seen": 1796462117.4810617,
+    "ast_hash": "b9efa799ea0811b80ec2b5f4e7e19d63",
+    "semantic_hash": "b9efa799ea0811b80ec2b5f4e7e19d63"
+  },
+  "ops/mac-mini/hermes/skills/project-manager/SKILL.md": {
+    "mtime": 1793719520.5347466,
+    "seen": 1796462117.4810627,
+    "ast_hash": "b4109d8343e4882cff01d304e571ce98",
+    "semantic_hash": "b4109d8343e4882cff01d304e571ce98"
+  },
+  "ops/mac-mini/next-steps-2026-10-30.md": {
+    "mtime": 1793719520.5349228,
+    "seen": 1796462117.4810636,
+    "ast_hash": "7bccf81e90981689796cfbc7e00b9d40",
+    "semantic_hash": "7bccf81e90981689796cfbc7e00b9d40"
+  },
+  "ops/mac-mini/status-2026-11-04.md": {
+    "mtime": 1794312728.2474906,
+    "seen": 1796462117.4810648,
+    "ast_hash": "3c0f4d9b7d475d055cdb3ba5d27454ce",
+    "semantic_hash": "3c0f4d9b7d475d055cdb3ba5d27454ce"
+  },
+  "ops/mac-mini/status-2026-11-05.md": {
+    "mtime": 1794312728.2474906,
+    "seen": 1796462117.4810658,
+    "ast_hash": "f2a0f7d134c4f93968c716653a4145d7",
+    "semantic_hash": "f2a0f7d134c4f93968c716653a4145d7"
+  },
+  "ops/mac-mini/twenty-crm/SKILL.md": {
+    "mtime": 1793719520.5349228,
+    "seen": 1796462117.4810667,
+    "ast_hash": "3a5c647779006d09ee42034bacf50979",
+    "semantic_hash": "3a5c647779006d09ee42034bacf50979"
+  },
+  "ops/reel-scout/README.md": {
+    "mtime": 1793719520.5349228,
+    "seen": 1796462117.4810677,
+    "ast_hash": "63bfdbedb382edc19515601464206532",
+    "semantic_hash": "63bfdbedb382edc19515601464206532"
+  },
+  "ops/reel-scout/SKILL.md": {
+    "mtime": 1793719520.535446,
+    "seen": 1796462117.4810688,
+    "ast_hash": "ad78d020fa9ea4d6d8d620dfa7c74e1d",
+    "semantic_hash": "ad78d020fa9ea4d6d8d620dfa7c74e1d"
+  },
+  "ops/reel-scout/requirements.txt": {
+    "mtime": 1793719520.5355258,
+    "seen": 1796462117.4810703,
+    "ast_hash": "b142533c53aff4e25fe9f08c1f285357",
+    "semantic_hash": "b142533c53aff4e25fe9f08c1f285357"
+  },
+  "ops/windows-pc/README.md": {
+    "mtime": 1793719520.5355258,
+    "seen": 1796462117.481071,
+    "ast_hash": "d29881ff6ed0023fad7595e4552642ae",
+    "semantic_hash": "d29881ff6ed0023fad7595e4552642ae"
+  }
+}
