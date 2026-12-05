@@ -4,21 +4,22 @@
 - Corpus is ~15,126 words - fits in a single context window. You may not need a graph.
 
 ## Summary
-- 236 nodes · 360 edges · 15 communities (9 shown, 6 thin omitted)
-- Extraction: 87% EXTRACTED · 13% INFERRED · 0% AMBIGUOUS · INFERRED: 46 edges (avg confidence: 0.88)
+- 236 nodes · 359 edges · 16 communities (10 shown, 6 thin omitted)
+- Extraction: 87% EXTRACTED · 13% INFERRED · 0% AMBIGUOUS · INFERRED: 45 edges (avg confidence: 0.88)
 - Token cost: 257,780 input · 0 output
 
 ## Community Hubs (Navigation)
 - Reel Scout Pipeline Code
-- Navi Agents Board (Jalon)
-- Mac Mini Rollout Steps
+- Hermes & Jalon Board Setup
 - Studio Pricing & Services
 - Non-Renter App Features
-- Twenty CRM & Reel Scout Setup
+- Navi Agents View Design
+- Mattermost Tools & CRM Skill
 - App Redesign Vision
 - Fleet Status Scripts
 - Windows PC Lead Bot
 - Reel Scout MCP Server
+- Twenty CRM Data & Access
 - graphify Project Rules
 - One-Name Rule
 - XP & Staff Check-in
@@ -38,14 +39,14 @@
 10. `extract_frames()` - 7 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `graphify skill (/graphify trigger)` --conceptually_related_to--> `graphify knowledge graph (graphify-out/)`  [INFERRED]
-  .claude/CLAUDE.md → CLAUDE.md
-- `Non-renter audit of milestone-app at 245905f` --semantically_similar_to--> `Placeholder pages (marketplace, feed, blog, Academy, tour, ranks)`  [INFERRED] [semantically similar]
-  docs/milestone-app-non-renter-appeal.md → docs/app-redesign-vision.md
 - `/agents page (Navi Agents view)` --references--> `Jalon agents board (/agents)`  [INFERRED]
   docs/navi-agents-view.md → ops/mac-mini/hermes/skills/project-manager/SKILL.md
 - `Hermes (Mattermost bot, 8:00 brief, Twenty CRM)` --references--> `Hermes reports to the Jalon board`  [INFERRED]
   docs/navi-agents-view.md → ops/mac-mini/hermes/README.md
+- `graphify skill (/graphify trigger)` --conceptually_related_to--> `graphify knowledge graph (graphify-out/)`  [INFERRED]
+  .claude/CLAUDE.md → CLAUDE.md
+- `Non-renter audit of milestone-app at 245905f` --semantically_similar_to--> `Placeholder pages (marketplace, feed, blog, Academy, tour, ranks)`  [INFERRED] [semantically similar]
+  docs/milestone-app-non-renter-appeal.md → docs/app-redesign-vision.md
 - `Agents board in Jalon (section B)` --references--> `POST /api/agents/event ingest endpoint`  [EXTRACTED]
   ops/mac-mini/next-steps-2026-10-30.md → docs/navi-agents-view.md
 
@@ -60,29 +61,29 @@
 - **Welcome offer launch flow (Stripe code, Supabase flag, app API, site deploy)** — ops_mac_mini_next_steps_2026_10_30_bienvenue10, ops_mac_mini_next_steps_2026_10_30_welcome_offer_migration, ops_mac_mini_next_steps_2026_10_30_welcome_offer_live_flag, ops_mac_mini_next_steps_2026_10_30_api_welcome, ops_mac_mini_next_steps_2026_10_30_milestone_site_deploy [EXTRACTED 1.00]
 - **Three ways to invoke reel-scout (skill, MCP server, Hermes wrapper)** — ops_reel_scout_skill, ops_reel_scout_readme_mcp_server_py, ops_reel_scout_readme_hermes_tool_wrapper, ops_reel_scout_readme_reel_scout_py [EXTRACTED 1.00]
 
-## Communities (15 total, 6 thin omitted)
+## Communities (16 total, 6 thin omitted)
 
 ### Community 0 - "Reel Scout Pipeline Code"
 Cohesion: 0.14
 Nodes (22): analyse_with_claude(), analyze(), build_analysis_content(), _client(), extract_audio(), extract_frames(), fetch_media(), fmt_ts() (+14 more)
 
-### Community 1 - "Navi Agents Board (Jalon)"
-Cohesion: 0.08
-Nodes (33): data/agent-events.jsonl store and in-memory roster, Agent fleet (Mac mini, MacBook Pro, Windows PC, old Mac), AgentSystemLabs/agent-office, /agents page (Navi Agents view), bagidea/bagidea-office, Brief box (send to Hermes or Remote Control session), Claude Code hook-to-event mapping, Deployment (Coolify volume, Cloudflare Access, Tailscale) (+25 more)
+### Community 1 - "Hermes & Jalon Board Setup"
+Cohesion: 0.09
+Nodes (31): scripts/navi-hook.sh, Hermes on the Mac mini: Jalon board + project manager, ~/.navi/hermes-hooks.yaml hooks block, Hermes reports to the Jalon board, scripts/install-navi-hook.sh, project-manager skill (Milestone fleet), GET $NAVI_URL/api/agents, Jalon agents board (/agents) (+23 more)
 
-### Community 2 - "Mac Mini Rollout Steps"
-Cohesion: 0.10
-Nodes (28): ~/.navi/hermes-hooks.yaml hooks block, Mac mini next steps (Oct 30, 2026), Agents board in Jalon (section B), app.milestone.uno/api/welcome, Stripe promotion code BIENVENUE10, Cloudflare Access 'Agents ingest' bypass policy, milestone-app PR #4 (/api/agent/navi), milestone-site Cloudflare Worker deploy (+20 more)
-
-### Community 3 - "Studio Pricing & Services"
+### Community 2 - "Studio Pricing & Services"
 Cohesion: 0.09
 Nodes (22): KJ (Studio A engineer), Prophet Rev2 parts as a service, Remote services on mics, Prophet Rev2 and Apollo (pillar C), Outdated SSL 9000J copy across app, Store with Stripe checkout (beats, sample packs), STUDIO_A_SERVICES price list, Break-even (~$36K/month, $433K/year), Cash-flow table understates early losses (+14 more)
 
-### Community 4 - "Non-Renter App Features"
+### Community 3 - "Non-Renter App Features"
 Cohesion: 0.12
 Nodes (20): Placeholder pages (marketplace, feed, blog, Academy, tour, ranks), Rejoins le collectif pipeline, Milestone Academy online (pillar D), Agency overflow as paid app briefs, Milestone App: Why Use It If You Never Book a Room?, Feedback queue, Jax AI tile, LISTINGS hard-coded marketplace samples (src/lib/content.ts) (+12 more)
 
-### Community 5 - "Twenty CRM & Reel Scout Setup"
+### Community 4 - "Navi Agents View Design"
+Cohesion: 0.12
+Nodes (22): data/agent-events.jsonl store and in-memory roster, Agent fleet (Mac mini, MacBook Pro, Windows PC, old Mac), AgentSystemLabs/agent-office, /agents page (Navi Agents view), bagidea/bagidea-office, Brief box (send to Hermes or Remote Control session), Claude Code hook-to-event mapping, Deployment (Coolify volume, Cloudflare Access, Tailscale) (+14 more)
+
+### Community 5 - "Mattermost Tools & CRM Skill"
 Cohesion: 0.12
 Nodes (18): Fleet standup cron (45 7 * * 1-5), Mattermost home channel, twenty-crm skill (Milestone CRM), install.sh script, reel-scout README, Claude vision + structured output analysis, Claude web search lookup, faster-whisper transcription (+10 more)
 
@@ -98,25 +99,29 @@ Nodes (10): c, f, headers, url, c, f, headers, text (+2 more)
 Cohesion: 0.25
 Nodes (6): Milestone AI fleet (mini/*, mbp/*, win/*, jobs), Windows PC: 24/7 lead bot setup, Milestone lead bot ($15K+, always-on), Tailscale (shared account with Mac mini), WSL Ubuntu (Claude Code host), setup-ubuntu.sh script
 
+### Community 10 - "Twenty CRM Data & Access"
+Cohesion: 0.25
+Nodes (8): Oct 24 Hermes guard hooks (Twenty, Scrapling), amountMicros (CAD, $1 = 1,000,000), Milestone app hourly sync into People, Cloudflare Access service token (CF_ACCESS_CLIENT_ID/SECRET), milestoneRelation field (MEMBER / PODCAST_CLIENT), Opportunities pipelines (OCCUPANCY, AGENCY, MARKETPLACE), Twenty CRM (crm.milestone.uno), twenty() curl shell helper
+
 ## Knowledge Gaps
-- **32 isolated node(s):** `graphify skill (/graphify trigger)`, `Inconsistent page naming`, `Desktop header with search (Cmd-K command palette)`, `Le Lad (events)`, `Agency card (milestone.uno/agency)` (+27 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 69 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **33 isolated node(s):** `graphify skill (/graphify trigger)`, `Inconsistent page naming`, `Desktop header with search (Cmd-K command palette)`, `Le Lad (events)`, `Agency card (milestone.uno/agency)` (+28 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 70 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **6 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `project-manager skill (Milestone fleet)` connect `Navi Agents Board (Jalon)` to `Windows PC Lead Bot`, `Mac Mini Rollout Steps`, `Twenty CRM & Reel Scout Setup`, `Fleet Status Scripts`?**
+- **Why does `project-manager skill (Milestone fleet)` connect `Hermes & Jalon Board Setup` to `Windows PC Lead Bot`, `Mattermost Tools & CRM Skill`, `Fleet Status Scripts`?**
   _High betweenness centrality (0.110) - this node is a cross-community bridge._
 - **What connects `graphify skill (/graphify trigger)`, `Inconsistent page naming`, `Desktop header with search (Cmd-K command palette)` to the rest of the system?**
-  _32 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _33 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Reel Scout Pipeline Code` be split into smaller, more focused modules?**
   _Cohesion score 0.14102564102564102 - nodes in this community are weakly interconnected._
-- **Why does `Agents board in Jalon (section B)` connect `Mac Mini Rollout Steps` to `Windows PC Lead Bot`, `Navi Agents Board (Jalon)`?**
-  _High betweenness centrality (0.101) - this node is a cross-community bridge._
-- **Should `Navi Agents Board (Jalon)` be split into smaller, more focused modules?**
-  _Cohesion score 0.07899159663865546 - nodes in this community are weakly interconnected._
-- **Should `Mac Mini Rollout Steps` be split into smaller, more focused modules?**
-  _Cohesion score 0.09852216748768473 - nodes in this community are weakly interconnected._
+- **Why does `Agents board in Jalon (section B)` connect `Hermes & Jalon Board Setup` to `Windows PC Lead Bot`, `Navi Agents View Design`?**
+  _High betweenness centrality (0.100) - this node is a cross-community bridge._
+- **Should `Hermes & Jalon Board Setup` be split into smaller, more focused modules?**
+  _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._
 - **Should `Studio Pricing & Services` be split into smaller, more focused modules?**
   _Cohesion score 0.09486166007905138 - nodes in this community are weakly interconnected._
+- **Should `Non-Renter App Features` be split into smaller, more focused modules?**
+  _Cohesion score 0.12121212121212122 - nodes in this community are weakly interconnected._
