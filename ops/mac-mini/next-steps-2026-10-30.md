@@ -46,3 +46,20 @@ bottom; each step says what to check. Nothing here touches member data.
 
 - milestone-app PR #4 (`/api/agent/navi`): merge, then set `MILESTONE_API_URL` and `AGENT_API_KEY` in Jalon's
   Coolify env so the money and bookings channels light up.
+
+## D. Agency Agents on the Mac mini (James, Dec 17: "on the mini, not the MacBook")
+
+The marketing, design, sales and paid-media agents from msitarzewski/agency-agents (37 + 10 + 9 + 7 = 63 persona
+files) go on the mini, under the macOS user that runs Claude Code there (the one whose `claude` is signed in).
+
+```bash
+git clone --depth 1 https://github.com/msitarzewski/agency-agents ~/src/agency-agents
+cd ~/src/agency-agents && ./scripts/install.sh --tool claude-code --division marketing,design,sales,paid-media
+ls ~/.claude/agents | wc -l          # about 63
+ls ~/.claude/agents | grep marketing # the 37 marketing ones
+```
+
+They are on-demand personas, not running processes: a session says "activate the Growth Hacker and …" and the
+agent shows on the Jalon board as a sub-agent beside that session's desk while it works (section B hook required).
+If the MacBook has a copy in `~/.claude/agents/`, remove the `marketing-*`, `design-*`, `sales-*` and
+`paid-media-*` files there so there is one home.
